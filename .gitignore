@@ -1,0 +1,19 @@
+# Big data files (too large for GitHub)
+data/
+*.jsonl
+
+# Trained models
+alignment/benchmark/lgbm/
+alignment/benchmark/lgbm_smoke/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Mac
+.DS_Store
+
+# Not on GitHub yet (being cleaned up)
+alignment/
